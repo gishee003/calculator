@@ -4,7 +4,7 @@ pipeline {
     environment {
         // Defines variables used throughout the pipeline
         DOCKER_IMAGE_NAME = 'calculator'
-        GITHUB_REPO_URL = 'https://github.com/BThangaraju/calculator.git'
+        GITHUB_REPO_URL = 'https://github.com/gishee003/calculator.git'
     }
 
     stages {
@@ -32,8 +32,8 @@ pipeline {
                 script {
                     // Uses the 'DockerHubCred' created in Jenkins credentials
                     docker.withRegistry('', 'DockerHubCred') {
-                        sh "docker tag ${DOCKER_IMAGE_NAME} iiitb/calculator:latest"
-                        sh 'docker push iiitb/calculator'
+                        sh "docker tag ${DOCKER_IMAGE_NAME} kirtinigam003/calculator:latest"
+                        sh 'docker push kirtinigam003/calculator'
                     }
                 }
             }

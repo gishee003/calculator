@@ -1,1 +1,1 @@
-localhost ansible_user=kirtinigam003 ansible_ssh_pass=kirti
+localhost ansible_user=kirtinigam003 ansible_ssh_pass=Deep@2212 ansible_connection=local
